@@ -1,0 +1,107 @@
+{
+  "type": "object",
+  "properties": {
+    "标题": {
+      "type": "string"
+    },
+    "人物": {
+      "type": "string"
+    },
+    "目标": {
+      "type": "string",
+      "description": "希望观众看懂的事，不加自己的判断。"
+    },
+    "画幅": {
+      "type": "string",
+      "enum": [
+        "9:16",
+        "16:9",
+        "未知"
+      ]
+    },
+    "动作": {
+      "type": "string",
+      "description": "完整保留动作顺序、原始秒数和不做的动作。"
+    },
+    "台词": {
+      "type": "string",
+      "description": "逐字提取，保留说话者与起止时间。"
+    },
+    "声音": {
+      "type": "string"
+    },
+    "限制": {
+      "type": "string",
+      "description": "原文明确要求，不推测；无则空。"
+    },
+    "知情": {
+      "type": "string",
+      "enum": [
+        "早知",
+        "初闻",
+        "未知"
+      ],
+      "description": "已知真相的听者早知。没有说明则未知。"
+    },
+    "揭示": {
+      "type": "string",
+      "enum": [
+        "提前",
+        "延后",
+        ""
+      ]
+    },
+    "排练": {
+      "type": "string",
+      "enum": [
+        "隐瞒",
+        "误读",
+        "离开",
+        "主动权",
+        ""
+      ],
+      "description": "只用最合适的一个，没有则空。"
+    },
+    "依据": {
+      "type": "string"
+    },
+    "观察": {
+      "type": "string"
+    },
+    "起势": {
+      "type": "string"
+    },
+    "转折": {
+      "type": "string"
+    },
+    "落点": {
+      "type": "string"
+    },
+    "现场指令": {
+      "type": "string"
+    },
+    "试排办法": {
+      "type": "string"
+    },
+    "复看判据": {
+      "type": "string"
+    },
+    "取舍理由": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "标题",
+    "人物",
+    "目标",
+    "画幅",
+    "动作",
+    "台词",
+    "声音",
+    "限制",
+    "知情",
+    "揭示",
+    "排练"
+  ],
+  "additionalProperties": false
+}

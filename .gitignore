@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.ruff_cache/
+
+# Personal working files belong outside this checkout.
+/draft*.md
+/scene*.txt
+/receipt*.txt
+/work/
+/outputs/
+/.cinekiln-local/
