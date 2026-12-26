@@ -1,10 +1,10 @@
 ![CineKiln](docs/assets/banner.png)
 
-[中文](README.md)　 `0.1.0 candidate`　 `Python 3.11+`　 [Apache 2.0](LICENSE)
+[中文](README.md)　 `v0.1.0`　 `Python 3.11+`　 [Apache 2.0](LICENSE)
 
 **A directing Skill for a two-person scene in Chinese.** Compare shots with your AI assistant, rehearse an action, revise the scene and check the final Markdown before handing it to the crew.
 
-[Watch the 50s demo](docs/media/demo-16x9.mp4) · [Read a report](examples/laundry/Director.md) · [Download and install](#install-the-skill) · [Try it offline](#offline-demo)
+[Read a report](examples/laundry/Director.md) · [Download and install](#install-the-skill) · [Try it offline](#offline-demo) · [Demo MP4](docs/media/demo-16x9.mp4)
 
 ## Do you cut before he finishes the lie?
 
@@ -22,11 +22,11 @@
 
 ## Install the Skill
 
-**Start with the [full project ZIP](https://github.com/kilnsidelab/cinekiln/archive/refs/heads/main.zip).** You can also choose **Code → Download ZIP** on GitHub. Extract it and open `cinekiln-main`, where you will find `install.py` and `INSTALL.md`. You need Python 3.11+ and no extra packages.
+**Download the [full project ZIP](https://github.com/kilnsidelab/cinekiln/releases/download/v0.1.0/CineKiln-0.1.0.zip).** Extract it and open `cinekiln`, which contains `install.py` and `INSTALL.md`. If you used **Code → Download ZIP** on main, open `cinekiln-main`. You need Python 3.11+ and no extra packages.
 
 - **Try one scene.** Use the [offline demo](#offline-demo) or open the whole project including `.agents` in Codex.
-- **Skill only.** Open the [standalone Skill ZIP](downloads/cinekiln-skill.zip) and select **Download raw file**. Extract it, keep the hidden manifest and run the commands below in the inner `cinekiln` folder. [Package checks](INSTALL.md#english)
-- **Watch the walkthrough.** [Landscape](docs/media/demo-16x9.mp4) · [Portrait](docs/media/demo-9x16.mp4). Both edits use real results with Chinese captions. Download the MP4 if the browser does not play it.
+- **Skill only.** Download the [standalone Skill ZIP](https://github.com/kilnsidelab/cinekiln/releases/download/v0.1.0/cinekiln-skill.zip). Extract it, keep the hidden manifest and run the commands below in the inner `cinekiln` folder. [Package checks](INSTALL.md#english)
+- **Watch the walkthrough.** [Landscape](docs/media/demo-16x9.mp4) · [Portrait](docs/media/demo-9x16.mp4). Both edits use real results with Chinese captions. Choose **Download raw file** on GitHub or open the MP4 in `docs/media` in the full project.
 
 Ask a terminal-capable assistant to do this, substituting your host for Codex.
 

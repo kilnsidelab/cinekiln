@@ -1,6 +1,6 @@
 # 使用与分发 / Use and redistribution
 
-首发候选 · Apache License 2.0（`Apache-2.0`）。本页帮助你判断日常使用场景，具体条款以 [LICENSE](LICENSE) 为准。[NOTICE](NOTICE) 记录项目来源。
+CineKiln 0.1.0 · Apache License 2.0（`Apache-2.0`）。本页帮助你判断日常使用场景，具体条款以 [LICENSE](LICENSE) 为准。[NOTICE](NOTICE) 记录项目来源。
 
 ## 我能用它接商业项目吗？
 
@@ -25,7 +25,7 @@
 
 ## English
 
-The initial release candidate uses [Apache License 2.0](LICENSE) for the included code, tests, Skill, method descriptions, documentation, templates and examples unless marked otherwise. This guide adds no license terms. See [NOTICE](NOTICE) for attribution and [BRAND.md](BRAND.md) for brand use.
+CineKiln 0.1.0 uses [Apache License 2.0](LICENSE) for the included code, tests, Skill, method descriptions, documentation, templates and examples unless marked otherwise. This guide adds no license terms. See [NOTICE](NOTICE) for attribution and [BRAND.md](BRAND.md) for brand use.
 
 You can create commercial films and client reports. Using the tool alone does not require sharing your script, film, report or revenue, using a particular API, showing a watermark or crediting the project on screen. Optional branding may be removed. The project claims no rights to your inputs. Check rights in scripts, assets, model services and client agreements separately.
 

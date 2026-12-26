@@ -12,7 +12,7 @@ if [[ -z "$py" ]]; then
 fi
 while true; do
   print
-  print 'CINEKILN  铸镜    /    v0.1.0 本地版'
+  print 'CineKiln  铸镜    /    v0.1.0'
   print '1  洗衣店 · 删除字幕前后'
   print '2  洗衣店 · 改成一镜到底'
   print '3  双人争吵 · 谁让谁停下'

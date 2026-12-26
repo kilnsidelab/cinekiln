@@ -8,12 +8,12 @@
 
 | 要做什么 | 下载与打开 |
 | --- | --- |
-| 第一次体验、离线试跑、看视频或读测试 | [完整项目 ZIP](https://github.com/kilnsidelab/cinekiln/archive/refs/heads/main.zip)，解压进入 `cinekiln-main`。包含下面的小包，不用下载两次。 |
-| 在自己的作品里安装 | [独立 Skill ZIP](downloads/cinekiln-skill.zip)，文件页选 **Download raw file**，或在完整项目的 `downloads/` 里取同名文件。解压进入能同时看见 `SKILL.md`、`install.py` 的 `cinekiln` 目录。 |
+| 第一次体验、离线试跑、看视频或读测试 | [完整项目 ZIP](https://github.com/kilnsidelab/cinekiln/releases/download/v0.1.0/CineKiln-0.1.0.zip)，解压后进入含 `install.py` 与 `INSTALL.md` 的 `cinekiln`。也可以从 **Code → Download ZIP** 获取 main 分支，解压后为 `cinekiln-main`。 |
+| 在自己的作品里安装 | [独立 Skill ZIP](https://github.com/kilnsidelab/cinekiln/releases/download/v0.1.0/cinekiln-skill.zip)，或在完整项目的 `downloads/` 里取同名文件。解压进入能同时看见 `SKILL.md`、`install.py` 的 `cinekiln` 目录。 |
 
-私有阶段需先登录有访问权限的 GitHub 账号。遇到 404 先确认账号和仓库访问权。两个包任选其一。源码里的 `skills/cinekiln` 只有说明，不能替代独立包。小包不含完整首页、测试、视频或 macOS 启动器。
+如果浏览器自动解压，只需找到含 `install.py` 的那层。两个包任选其一。源码里的 `skills/cinekiln` 只有说明，不能替代独立包。小包不含完整首页、测试、视频或 macOS 启动器。
 
-如需校验，把 [SHA256SUMS](downloads/SHA256SUMS) 与独立 ZIP 放在同一目录，在该目录运行 `shasum -a 256 -c SHA256SUMS`（macOS）或 `sha256sum -c SHA256SUMS`（Linux）。不一致时请停止。独立包解压时保留隐藏文件 `.cinekiln-install.json`。解压工具若增添额外文件导致校验失败，请改用完整项目。
+[发布附件的 SHA256SUMS](https://github.com/kilnsidelab/cinekiln/releases/download/v0.1.0/SHA256SUMS) 列出两个 ZIP。只下载一个包时，计算该文件的 SHA-256 并对照同名行。完整包内的 [downloads/SHA256SUMS](downloads/SHA256SUMS) 只校验随附的小包。进入 `downloads` 运行 `shasum -a 256 -c SHA256SUMS`（macOS）或 `sha256sum -c SHA256SUMS`（Linux）。不一致时请停止。独立包解压时保留隐藏文件 `.cinekiln-install.json`。解压工具若增添额外文件导致校验失败，请改用完整项目。
 
 ## 给助手的安装步骤
 
@@ -71,7 +71,7 @@ python3 install.py uninstall --host codex
 
 ## English
 
-Download the [full project](https://github.com/kilnsidelab/cinekiln/archive/refs/heads/main.zip) for the complete demo or the [standalone Skill](downloads/cinekiln-skill.zip) for installation. While the repository is private, sign in with access. For the Skill, choose **Download raw file** and compare the ZIP with [SHA256SUMS](downloads/SHA256SUMS) before extracting. Keep `.cinekiln-install.json`. Use the folder containing `install.py` and Python 3.11+. Run the first three commands above from the folder containing install.py. Replace codex with claude, dsh or workbuddy. Inspect the preview, install, then check for the path and version. Repeat --host to select multiple hosts. Each receives its own offline copy. No package manager or model credentials are needed.
+Download the [full project](https://github.com/kilnsidelab/cinekiln/releases/download/v0.1.0/CineKiln-0.1.0.zip) for the complete demo or the [standalone Skill](https://github.com/kilnsidelab/cinekiln/releases/download/v0.1.0/cinekiln-skill.zip) for installation. Open the extracted `cinekiln` folder. If you downloaded main with Code → Download ZIP, open `cinekiln-main`. Compare your ZIP with its matching line in the [release checksums](https://github.com/kilnsidelab/cinekiln/releases/download/v0.1.0/SHA256SUMS). The [bundled checksum](downloads/SHA256SUMS) covers the small ZIP only. Keep `.cinekiln-install.json`. Use the folder containing `install.py` and Python 3.11+. Run the first three commands above from the folder containing install.py. Replace codex with claude, dsh or workbuddy. Inspect the preview, install, then check for the path and version. Repeat --host to select multiple hosts. Each receives its own offline copy. No package manager or model credentials are needed.
 
 Reopen your own project outside the checkout. Choose the Skill and ask only for its version. The Codex skill list, Claude Code command list, DSH Web menu and WorkBuddy 5.13.2 installed Skills list were verified on macOS. WorkBuddy ZIP import was not tested. If available, use its Skills upload dialog with the separate skill ZIP instead of the installer. Manage imports in the client. No automatic routing, live inference or other operating system is assumed.
 

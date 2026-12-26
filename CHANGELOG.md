@@ -1,6 +1,6 @@
 # 版本记录 / Changelog
 
-## 0.1.0 · 待发布 / Unreleased
+## [0.1.0](https://github.com/kilnsidelab/cinekiln/releases/tag/v0.1.0)
 
 - 可按宿主离线安装、校验、更新和卸载。macOS 上已验证 Codex、Claude Code、DSH Web 和 WorkBuddy 的技能入口。
 - 增加独立技能包、校验摘要、横竖屏案例演示和双语下载步骤。

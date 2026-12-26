@@ -1,10 +1,10 @@
 ![CineKiln 铸镜](docs/assets/banner.png)
 
-[English](README.en.md)　 `0.1.0 候选版`　 `Python 3.11+`　 [Apache 2.0](LICENSE)
+[English](README.en.md)　 `v0.1.0`　 `Python 3.11+`　 [Apache 2.0](LICENSE)
 
 **给 AI 助手的单场导演工具。** 用一场中文双人戏比较拍法、排练动作、连续改稿，再核对交给剧组的分镜。
 
-[看 50 秒演示](docs/media/demo-16x9.mp4)　 [先读导演稿](examples/laundry/Director.md)　 [下载与安装](#安装-skill)　 [免安装试跑](#离线演示)
+[读导演稿](examples/laundry/Director.md) · [下载与安装](#安装-skill) · [离线试跑](#离线演示) · [演示 MP4](docs/media/demo-16x9.mp4)
 
 ## 弟弟还没说完，要切到姐姐吗？
 
@@ -22,11 +22,11 @@
 
 ## 安装 Skill
 
-**第一次使用，选[完整项目 ZIP](https://github.com/kilnsidelab/cinekiln/archive/refs/heads/main.zip)。** 也可以在仓库首页选 **Code → Download ZIP**。解压后打开 `cinekiln-main`，看到 `install.py` 和 `INSTALL.md` 就到了。需要 Python 3.11+，无需 pip 或指定模型。
+**第一次使用，下载[完整项目 ZIP](https://github.com/kilnsidelab/cinekiln/releases/download/v0.1.0/CineKiln-0.1.0.zip)。** 解压后打开 `cinekiln`，确认能看到 `install.py` 和 `INSTALL.md`。如果从 **Code → Download ZIP** 下载 main 分支，请打开 `cinekiln-main`。需要 Python 3.11+，无需 pip 或指定模型。
 
 - **只试一场**　直接[离线演示](#离线演示)，或用 Codex 打开含隐藏目录 `.agents` 的项目根。
-- **只要技能**　选[独立 Skill ZIP](downloads/cinekiln-skill.zip)，在文件页点 **Download raw file**。解压后进入内层 `cinekiln`，保留隐藏清单，按下方命令安装。[两种下载方式与校验](INSTALL.md)
-- **先看效果**　[横屏](docs/media/demo-16x9.mp4) · [竖屏](docs/media/demo-9x16.mp4)。演示按实跑结果剪排。若网页不播放，下载 MP4 后打开。
+- **只要技能**　下载[独立 Skill ZIP](https://github.com/kilnsidelab/cinekiln/releases/download/v0.1.0/cinekiln-skill.zip)。解压后进入内层 `cinekiln`，保留隐藏清单，按下方命令安装。[两种下载方式与校验](INSTALL.md)
+- **看 50 秒演示**　[横屏](docs/media/demo-16x9.mp4) · [竖屏](docs/media/demo-9x16.mp4)。演示按实跑结果剪排。在 GitHub 文件页点 **Download raw file** 下载 MP4，或打开完整包里的 `docs/media`。
 
 把下面这句话发给能执行本地命令的助手。将 Codex 换成你使用的宿主即可。
 
