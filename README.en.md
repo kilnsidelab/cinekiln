@@ -2,9 +2,9 @@
 
 [中文](README.md)　 `0.1.0 candidate`　 `Python 3.11+`　 [Apache 2.0](LICENSE)
 
-**Rehearse a scene with your AI assistant.** Compare two shots, change one action and check the Markdown you actually hand to the crew. Scene sheets and reports are in Chinese.
+**A directing Skill for a two-person scene in Chinese.** Compare shots with your AI assistant, rehearse an action, revise the scene and check the final Markdown before handing it to the crew.
 
-[Install the Skill](#install-the-skill) / [Read a report](examples/laundry/Director.md) / [Try the offline demo](#offline-demo)
+[Watch the 50s demo](docs/media/demo-16x9.mp4) · [Read a report](examples/laundry/Director.md) · [Download and install](#install-the-skill) · [Try it offline](#offline-demo)
 
 ## Do you cut before he finishes the lie?
 
@@ -22,11 +22,15 @@
 
 ## Install the Skill
 
-Open the full extracted folder containing `install.py`. Python 3.11+ is enough. To try it without installing, open the complete project including `.agents` in Codex or use the offline demo.
+**Start with the [full project ZIP](https://github.com/kilnsidelab/cinekiln/archive/refs/heads/main.zip).** You can also choose **Code → Download ZIP** on GitHub. Extract it and open `cinekiln-main`, where you will find `install.py` and `INSTALL.md`. You need Python 3.11+ and no extra packages.
+
+- **Try one scene.** Use the [offline demo](#offline-demo) or open the whole project including `.agents` in Codex.
+- **Skill only.** Open the [standalone Skill ZIP](downloads/cinekiln-skill.zip) and select **Download raw file**. Extract it, keep the hidden manifest and run the commands below in the inner `cinekiln` folder. [Package checks](INSTALL.md#english)
+- **Watch the walkthrough.** [Landscape](docs/media/demo-16x9.mp4) · [Portrait](docs/media/demo-9x16.mp4). Both edits use real results with Chinese captions. Download the MP4 if the browser does not play it.
 
 Ask a terminal-capable assistant to do this, substituting your host for Codex.
 
-> Read INSTALL.md here and use install.py to install CineKiln for Codex only. Preview the path first. Stop on conflicts. Check the version and explain how to use it in another project. Do not open my scripts.
+> Check for install.py and read INSTALL.md if present. Use install.py to install CineKiln for Codex only. Preview the path first. Stop on conflicts. Check the version and explain how to use it in another project. Do not open my scripts.
 
 Or run one command from this folder.
 
@@ -35,7 +39,7 @@ Or run one command from this folder.
 | Codex | `python3 install.py install --host codex` | `$cinekiln` |
 | Claude Code | `python3 install.py install --host claude` | `/cinekiln` |
 | DeepSeek Harness | `python3 install.py install --host dsh` | `/cinekiln` |
-| WorkBuddy | `python3 install.py install --host workbuddy` | Select in Skills and verify in the client |
+| WorkBuddy | `python3 install.py install --host workbuddy` | Find `cinekiln` under installed Skills |
 
 Run `python3 install.py check --host codex` with your host name. Look for the path and `CineKiln 0.1.0`. Reopen your own project and check that your host can find the Skill. [Multi-host setup, update and removal](INSTALL.md)
 

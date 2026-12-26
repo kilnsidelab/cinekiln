@@ -17,3 +17,9 @@ python3 -B -m unittest discover -s tests
 Start with a minimal fictional scene, one failure and one passing control. Follow [privacy guidance](SUPPORT.md) and report security issues [privately](SECURITY.md). Keep patches focused, add a regression test for behavior changes and check both READMEs for workflow changes. Run the command above from the project root on Python 3.11+. Include results, limitations, provenance and any relevant third-party notices.
 
 Submit only material you are authorized to contribute, including any required employer or client approval. Under [section 5](LICENSE), intentional submissions for inclusion are under Apache 2.0 unless explicitly stated otherwise or covered by a separate agreement. No copyright assignment is requested. Other terms need review before merging.
+
+## 独立包 / Standalone Skill
+
+改动安装内容后，在仓库根运行 `python3 -B tools/package_skill.py`，再运行 `python3 -B tools/package_skill.py --check`。提交前核对 ZIP 和摘要。打包只取安装器列出的文件。
+
+After changing installed files, rebuild with `python3 -B tools/package_skill.py`. Run `python3 -B tools/package_skill.py --check` to verify the checksum, file list and every entry against the installer.

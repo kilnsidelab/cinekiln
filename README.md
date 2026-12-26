@@ -2,9 +2,9 @@
 
 [English](README.en.md)　 `0.1.0 候选版`　 `Python 3.11+`　 [Apache 2.0](LICENSE)
 
-**给 AI 助手的单场导演工具。** 比较两种拍法，排练一个动作，改稿后再核对交给剧组的分镜。支持中文双人戏。
+**给 AI 助手的单场导演工具。** 用一场中文双人戏比较拍法、排练动作、连续改稿，再核对交给剧组的分镜。
 
-[装到常用助手](#安装-skill)　 [先看导演稿](examples/laundry/Director.md)　 [免安装演示](#离线演示)
+[看 50 秒演示](docs/media/demo-16x9.mp4)　 [先读导演稿](examples/laundry/Director.md)　 [下载与安装](#安装-skill)　 [免安装试跑](#离线演示)
 
 ## 弟弟还没说完，要切到姐姐吗？
 
@@ -22,11 +22,15 @@
 
 ## 安装 Skill
 
-打开完整解压目录，确认看得到 `install.py`。需要 Python 3.11+，无需 pip 或指定模型。任选一个宿主。**只想试一场？** Codex 可直接打开包含隐藏目录 `.agents` 的项目根，或用下方离线演示。
+**第一次使用，选[完整项目 ZIP](https://github.com/kilnsidelab/cinekiln/archive/refs/heads/main.zip)。** 也可以在仓库首页选 **Code → Download ZIP**。解压后打开 `cinekiln-main`，看到 `install.py` 和 `INSTALL.md` 就到了。需要 Python 3.11+，无需 pip 或指定模型。
+
+- **只试一场**　直接[离线演示](#离线演示)，或用 Codex 打开含隐藏目录 `.agents` 的项目根。
+- **只要技能**　选[独立 Skill ZIP](downloads/cinekiln-skill.zip)，在文件页点 **Download raw file**。解压后进入内层 `cinekiln`，保留隐藏清单，按下方命令安装。[两种下载方式与校验](INSTALL.md)
+- **先看效果**　[横屏](docs/media/demo-16x9.mp4) · [竖屏](docs/media/demo-9x16.mp4)。演示按实跑结果剪排。若网页不播放，下载 MP4 后打开。
 
 把下面这句话发给能执行本地命令的助手。将 Codex 换成你使用的宿主即可。
 
-> 请从当前文件夹读取 INSTALL.md，使用 install.py 只为 Codex 安装 CineKiln。先预览路径，同名冲突就停。安装后检查版本，告诉我如何在另一个项目使用。不要打开我的剧本。
+> 请先确认当前文件夹里有 install.py，有 INSTALL.md 则先阅读。用 install.py 只为 Codex 安装 CineKiln。先预览路径，同名冲突就停。安装后检查版本，告诉我如何在另一个项目使用。不要打开我的剧本。
 
 也可直接在解压目录运行对应的一行。每个宿主各有一份，移走下载目录仍可用。
 
@@ -35,7 +39,7 @@
 | Codex | `python3 install.py install --host codex` | `$cinekiln` |
 | Claude Code | `python3 install.py install --host claude` | `/cinekiln` |
 | DeepSeek Harness | `python3 install.py install --host dsh` | `/cinekiln` |
-| WorkBuddy | `python3 install.py install --host workbuddy` | 从技能页选择，需在客户端确认 |
+| WorkBuddy | `python3 install.py install --host workbuddy` | 技能 → 已安装，查找 `cinekiln` |
 
 安装后运行 `python3 install.py check --host codex`（替换末尾宿主名）。在自己的作品目录重开会话。程序可运行与宿主能发现技能要分别验证。[多端安装、更新与卸载](INSTALL.md)
 
@@ -100,6 +104,8 @@ cat "$work/receipt.txt"
 python3 -B -m cinekiln check examples/laundry/leak.json
 python3 -B -m cinekiln direct examples/laundry/scene.txt --source examples/laundry/source.txt --timing examples/laundry/leak.json --after examples/laundry/fixed.json
 ```
+
+在 macOS 上检查过四个宿主的技能入口与本地程序。客户端发现技能后，仍需确认当前会话能执行命令。[验证范围](INSTALL.md) · [提交脱敏反馈](SUPPORT.md)
 
 ## 许可与商用
 

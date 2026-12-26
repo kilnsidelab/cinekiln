@@ -10,10 +10,10 @@ CineKiln 是产品英文名，铸镜是中文名。CINEKILN 用于影视厂牌�
 
 [Apache 2.0 第 6 条](LICENSE) 保留对来源作合理、惯常描述以及复制 NOTICE 所需的使用。它不提供把项目名称、商标或标志用作你自己产品标识的普遍许可。请用自己的名称区分独立发行版，避免暗示官方出品、认证、合作或背书。
 
-首页仅用合成横幅展示标识。仓库未附带独立 Logo 源文件、头像、字标母版、厂牌片头片尾或动效母版。使用这些素材或提出联名合作，请另行向有权授权的一方确认。本说明不改变代码许可，也不限制许可证允许的商业竞争或法律允许的使用。
+首页横幅和演示片为合成展示。演示片内含厂牌落款，独立 Logo、头像、字标与厂牌动效母版均不随附。使用这些素材或提出联名合作，请另行向有权授权的一方确认。本说明不改变代码许可，也不限制许可证允许的商业竞争或法律允许的使用。
 
 ## English
 
 Use **CineKiln** for the product, **铸镜** for its Chinese name and **CINEKILN** for the studio wordmark. **Kilnside Lab** identifies the project maintainer. An accurate statement such as “Based on CineKiln, independently maintained by Paper Boat” describes origin. Optional screen credits may identify CineKiln as a tool.
 
-Section 6 of the [license](LICENSE) covers customary origin references and reproduction of NOTICE. It gives no general permission to brand another product with these names or marks. Distinguish independent distributions and avoid implying endorsement or production credit. The README banner shows the project identity. Standalone logo masters, avatars and studio idents are outside this distribution. Check separate rights for those assets or co-branding. This guide adds no software license restrictions.
+Section 6 of the [license](LICENSE) covers customary origin references and reproduction of NOTICE. It gives no general permission to brand another product with these names or marks. Distinguish independent distributions and avoid implying endorsement or production credit. The banner and walkthrough show the project identity. Standalone logo files, avatars and studio ident masters are outside this distribution. Check separate rights for those assets or co-branding. This guide adds no software license restrictions.
