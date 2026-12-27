@@ -105,7 +105,15 @@ python3 -B -m cinekiln check examples/laundry/leak.json
 python3 -B -m cinekiln direct examples/laundry/scene.txt --source examples/laundry/source.txt --timing examples/laundry/leak.json --after examples/laundry/fixed.json
 ```
 
-在 macOS 上检查过四个宿主的技能入口与本地程序。客户端发现技能后，仍需确认当前会话能执行命令。[验证范围](INSTALL.md) · [提交脱敏反馈](SUPPORT.md)
+在 macOS 上检查过四个宿主的技能入口与本地程序。客户端发现技能后，仍需确认当前会话能执行命令。[验证范围](INSTALL.md)
+
+## 反馈与联系
+
+- 试完一场戏，欢迎在[首试反馈](https://github.com/kilnsidelab/cinekiln/issues/1)里说说你改了哪个镜头，或卡在哪一步。
+- 安装或使用遇到问题？先查 [GitHub Issues](https://github.com/kilnsidelab/cinekiln/issues)。不方便公开时，请将[脱敏后的问题描述](SUPPORT.md)发到 [support@cinekiln.com](mailto:support@cinekiln.com)。请勿发送真实剧本或密钥。
+- 品牌与合作请联系 [hello@cinekiln.com](mailto:hello@cinekiln.com)。
+
+由 [Kilnside Lab](https://github.com/kilnsidelab) 维护 · [cinekiln.com](https://cinekiln.com)（当前跳转到本仓库） · [X @CineKiln](https://x.com/CineKiln)
 
 ## 许可与商用
 

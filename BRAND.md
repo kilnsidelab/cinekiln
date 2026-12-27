@@ -2,6 +2,8 @@
 
 CineKiln 是产品英文名，铸镜是中文名。CINEKILN 用于影视厂牌字标。Kilnside Lab 是项目维护标识。大小写不代表不同产品或授权等级。
 
+介绍铸镜时可链接 [cinekiln.com](https://cinekiln.com)。引用具体版本请链接对应的 [GitHub Release](https://github.com/kilnsidelab/cinekiln/releases)。品牌素材和合作咨询请联系 [hello@cinekiln.com](mailto:hello@cinekiln.com)。
+
 | 场景 | 建议写法 |
 | --- | --- |
 | 教程、文章、演示 | “用 CineKiln 铸镜排练一场双人戏” |
@@ -13,6 +15,8 @@ CineKiln 是产品英文名，铸镜是中文名。CINEKILN 用于影视厂牌�
 首页横幅和演示片为合成展示。演示片内含厂牌落款，独立 Logo、头像、字标与厂牌动效母版均不随附。使用这些素材或提出联名合作，请另行向有权授权的一方确认。本说明不改变代码许可，也不限制许可证允许的商业竞争或法律允许的使用。
 
 ## English
+
+Link to [cinekiln.com](https://cinekiln.com) when introducing the project. Cite the relevant [GitHub release](https://github.com/kilnsidelab/cinekiln/releases) for a specific version. For brand assets and partnerships, contact [hello@cinekiln.com](mailto:hello@cinekiln.com).
 
 Use **CineKiln** for the product, **铸镜** for its Chinese name and **CINEKILN** for the studio wordmark. **Kilnside Lab** identifies the project maintainer. An accurate statement such as “Based on CineKiln, independently maintained by Paper Boat” describes origin. Optional screen credits may identify CineKiln as a tool.
 

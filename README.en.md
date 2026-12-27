@@ -105,6 +105,14 @@ python3 -B -m cinekiln check examples/laundry/leak.json
 python3 -B -m cinekiln direct examples/laundry/scene.txt --source examples/laundry/source.txt --timing examples/laundry/leak.json --after examples/laundry/fixed.json
 ```
 
+## Feedback and contact
+
+- Tried a scene? Tell us [which shot you changed or where you got stuck](https://github.com/kilnsidelab/cinekiln/issues/1).
+- For help with installation or use, check [GitHub Issues](https://github.com/kilnsidelab/cinekiln/issues). If you prefer to report privately, email a [sanitized description](SUPPORT.md) to [support@cinekiln.com](mailto:support@cinekiln.com). Keep real scripts and credentials out of reports.
+- For brand and partnership inquiries, contact [hello@cinekiln.com](mailto:hello@cinekiln.com).
+
+Maintained by [Kilnside Lab](https://github.com/kilnsidelab) · [cinekiln.com](https://cinekiln.com) (currently redirects to this repository) · [@CineKiln on X](https://x.com/CineKiln)
+
 ## License and commercial use
 
 Commercial productions, modifications, proprietary integrations and resale are welcome. Using the tool alone requires no revenue share, specific service or screen credit. See [use and redistribution](LICENSING.md) when distributing the tool or reproducing covered template content.
